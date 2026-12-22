@@ -91,7 +91,8 @@ make benchmark
 Naive median:     0.035630 seconds
 Optimized median: 0.003321 seconds
 Improvement:      90.7%
-PASS: performance target reached```
+PASS: performance target reached
+```
 
 Explain which parts of the speedup come from better memory locality and which parts come from reducing instruction overhead or processing multiple values per instruction.
 
