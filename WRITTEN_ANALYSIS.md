@@ -21,7 +21,8 @@ make policy-report
 
 Paste the twelve result rows below.
 
-```replacement,write policy,store-miss policy,hits,misses,evictions,write backs,lower writes,total cost
+```text
+replacement,write policy,store-miss policy,hits,misses,evictions,write backs,lower writes,total cost
 FIFO,write-through,write-allocate,21348,540,540,0,8064,452088
 FIFO,write-through,no-write-allocate,21240,648,540,0,8064,457488
 FIFO,write-back,write-allocate,21348,540,540,540,540,75888
@@ -33,7 +34,8 @@ LRU,write-back,no-write-allocate,21240,648,540,8,116,60088
 Random,write-through,write-allocate,16276,5612,5620,0,8064,705688
 Random,write-through,no-write-allocate,14480,7408,4772,0,8064,795488
 Random,write-back,write-allocate,16276,5612,5620,3069,3069,455938
-Random,write-back,no-write-allocate,14480,7408,4772,1,2645,524538```
+Random,write-back,no-write-allocate,14480,7408,4772,1,2645,524538
+```
 
 ## 3. Replacement policy
 
@@ -85,7 +87,8 @@ Paste your result from:
 make benchmark
 ```
 
-```Naive median:     0.035630 seconds
+```text
+Naive median:     0.035630 seconds
 Optimized median: 0.003321 seconds
 Improvement:      90.7%
 PASS: performance target reached```
